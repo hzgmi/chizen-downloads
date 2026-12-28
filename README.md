@@ -56,24 +56,26 @@
 
 ---
 
-## 🍔 تطبيق إدارة التوصيل — CHIZEN Food 1.0.2
+## 🍔 تطبيق إدارة التوصيل — CHIZEN Food 1.1.0
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-Food-1.0.2-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.0.2-food/CHIZEN-Food-1.0.2-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Food-1.0.2-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.0.2-food/CHIZEN-Food-1.0.2-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Food-1.0.2-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.0.2-food/CHIZEN-Food-1.0.2-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-Food-1.1.0-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.1.0-food/CHIZEN-Food-1.1.0-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Food-1.1.0-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.1.0-food/CHIZEN-Food-1.1.0-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Food-1.1.0-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.1.0-food/CHIZEN-Food-1.1.0-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Food-Setup-1.0.2.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.0.2-food-windows/CHIZEN-Food-Setup-1.0.2.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-Food-1.0.2-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.0.2-food-windows/CHIZEN-Food-1.0.2-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Food-Setup-1.1.0.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.1.0-food-windows/CHIZEN-Food-Setup-1.1.0.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-Food-1.1.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.1.0-food-windows/CHIZEN-Food-1.1.0-windows-portable.zip) |
 
-> **ما هو CHIZEN Food؟** تطبيق منفصل لإدارة توصيل «شيزن فود»: قائمة السواقين (إضافة/تعديل/إيقاف/حذف/بحث + استيراد مندوبي التوصيل الحاليين `delivery_mgr`)، تعيين سواقين توصيل لكل مدينة من مناطق عدن العشر مع مبلغ توصيل خاص لكل سواق في كل مدينة، وتعديل سعر توصيل المدينة للعميل (`foodShippingFee`). الدخول بحسابات CHIZEN الحالية: المدير العام (`super_admin`) أو مدير التوصيل (`delivery_mgr`).
+> **ما هو CHIZEN Food؟** تطبيق منفصل لإدارة توصيل «شيزن فود»: قائمة السواقين (إضافة/تعديل/إيقاف/حذف/بحث + استيراد مندوبي التوصيل الحاليين `delivery_mgr`)، تعيين سواقين توصيل لكل مدينة من مناطق عدن العشر مع مبلغ توصيل خاص لكل سواق في كل مدينة، وتعديل سعر توصيل المدينة للعميل (`foodShippingFee`). **وللمدير العام:** قسم «شيزن فود» لإدارة بنرات الطعام (`config/food_banners`)، المتاجر والمطاعم بأقسامها السبعة (`config/food_restaurants`)، الوجبات والمنتجات لكل متجر (`products`)، وأسعار توصيل شيزن فود لمناطق عدن (`config/pickup_areas`). الدخول بحسابات CHIZEN الحالية: المدير العام (`super_admin`) أو مدير التوصيل (`delivery_mgr`).
+
+> **جديد 1.1.0:** قسم «شيزن فود» (للمدير العام `super_admin` فقط): بنرات طعام حتى 4 مع معاينة حية، المتاجر والمطاعم في 7 أقسام (إضافة/تعديل/حذف/استعادة الافتراضي)، الوجبات والمنتجات لكل متجر مع قوائم افتراضية جاهزة، وأسعار توصيل شيزن فود لمناطق عدن. إضافة إلى كل مزايا السواقين والمدن وتعييناتهم السابقة.
 
 > **إصلاح 1.0.2 (ويندوز):** إصلاح انهيار التطبيق عند حفظ أي تعديل (استبدال معاملات Firestore بـ WriteBatch)، وإصلاح إزالة تعيين السواق من المنطقة أو حذف السواق لتُحفظ بشكل نهائي (كتابة مستند `config/food_delivery` كاملاً بدون merge).
 
