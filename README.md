@@ -6,24 +6,26 @@
 
 ---
 
-## 🛍️ تطبيق العملاء — CHIZEN 1.7.0
+## 🛍️ تطبيق العملاء — CHIZEN 1.8.0
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-1.7.0-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.7.0/CHIZEN-1.7.0-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.7.0-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.7.0/CHIZEN-1.7.0-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.7.0-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.7.0/CHIZEN-1.7.0-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-1.8.0-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.8.0/CHIZEN-1.8.0-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.8.0-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.8.0/CHIZEN-1.8.0-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.8.0-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.8.0/CHIZEN-1.8.0-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Setup-1.7.0.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.7.0-windows/CHIZEN-Setup-1.7.0.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-1.7.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.7.0-windows/CHIZEN-1.7.0-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Setup-1.8.0.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.8.0-windows/CHIZEN-Setup-1.8.0.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-1.8.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.8.0-windows/CHIZEN-1.8.0-windows-portable.zip) |
 
 > **كيف تختار نسخة أندرويد؟** اختر `arm64-v8a` لمعظم الهواتف الحديثة، و`armeabi-v7a` للهواتف القديمة (32-bit)، و`x86_64` للمحاكيات والأجهزة العاملة بمعالجات Intel.
+
+> **جديد 1.8.0:** فصل إتمام الشراء في السلة بين «السوق العام» و«شيزن فود» بزر مستقل لكل مجموعة، مع احتساب توصيل شيزن فود تلقائياً حسب منطقة التوصيل ومنع دمج الطلبين في طلب واحد، وإضافة حقل عنوان يدوي وتحديد موقع التسليم على الخريطة مع رابط خرائط Google يصل لباب المنزل في المجموعتين.
 
 > **ملاحظة إصدار 1.7.0:** عزل توصيل «شيزن فود» عن رسوم توصيل السوق حسب مناطق عدن، مع صور الأقسام الحية.
 
