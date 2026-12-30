@@ -102,7 +102,7 @@
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
 | مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.2.0.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.2.0-bookings-windows/CHIZEN-Bookings-Setup-1.2.0.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-Bookings-Setup-1.2.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.2.0-bookings-windows/CHIZEN-Bookings-1.2.0-windows-portable.zip) |
+| نسخة محمولة (Portable) | `CHIZEN-Bookings-1.2.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.2.0-bookings-windows/CHIZEN-Bookings-1.2.0-windows-portable.zip) |
 
 > **جديد 1.2.0:** التحكم الكامل بمحتوى السفر — بطاقات الخدمات (طيران / باصات / فنادق / حج وعمرة) بالمدن والأسعار ورفع الصور، مدن السفر لكل خدمة، إدارة بنرات السفر وبرامج الحج والعمرة، وعرض تفاصيل الحجوزات الجديدة (الفنادق والحج والعمرة) بشكل أوضح.
 
