@@ -2,30 +2,32 @@
 
 # CHIZEN — مركز التحميل الرسمي
 
-روابط التحميل المباشرة لأحدث إصدارات تطبيق العملاء **CHIZEN** وتطبيق الإدارة **CHIZEN Admin** وتطبيق إدارة التوصيل **CHIZEN Food**.
+روابط التحميل المباشرة لأحدث إصدارات تطبيق العملاء **CHIZEN** وتطبيق إدارة الحجوزات **CHIZEN Bookings** وتطبيق الإدارة **CHIZEN Admin** وتطبيق إدارة التوصيل **CHIZEN Food**.
 
 ---
 
-## 🛍️ تطبيق العملاء — CHIZEN 1.9.0
+## 🛍️ تطبيق العملاء — CHIZEN 1.10.0
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-1.9.0-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.9.0/CHIZEN-1.9.0-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.9.0-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.9.0/CHIZEN-1.9.0-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.9.0-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.9.0/CHIZEN-1.9.0-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-1.10.0-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.10.0/CHIZEN-1.10.0-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.10.0-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.10.0/CHIZEN-1.10.0-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.10.0-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.10.0/CHIZEN-1.10.0-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Setup-1.9.0.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.9.0-windows/CHIZEN-Setup-1.9.0.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-1.9.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.9.0-windows/CHIZEN-1.9.0-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Setup-1.10.0.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.10.0-windows/CHIZEN-Setup-1.10.0.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-1.10.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.10.0-windows/CHIZEN-1.10.0-windows-portable.zip) |
 
 > **كيف تختار نسخة أندرويد؟** اختر `arm64-v8a` لمعظم الهواتف الحديثة، و`armeabi-v7a` للهواتف القديمة (32-bit)، و`x86_64` للمحاكيات والأجهزة العاملة بمعالجات Intel.
 
-> **جديد 1.9.0:** تحديد منطقة التوصيل تلقائياً في إتمام الشراء من الموقع الحي أو المحفوظ على الخريطة مع تبسيط قسم التسليم وعرض ملخص المنطقة والخريطة المصغرة، وعرض جميع الأسعار بعملة العرض المختارة من الإعدادات (ريال يمني / سعودي / دولار) في كل التطبيق مع إظهار العملتين الأخريين كأسعار مساعدة.
+> **جديد 1.10.0:** لوحة الحجز الجديدة — أربعة مربعات خدمات (طيران / باصات / حج وعمرة / الفنادق) تعرض بطاقات العروض المضافة من تطبيق إدارة الحجوزات (المدينة والسعر والصورة والتفاصيل)، والنقر على أي بطاقة يفتح نموذج الحجز الخاص بها مع تعبئة بياناته مسبقاً وحساب السعر التقريبي تلقائياً — بما في ذلك حجز الفنادق بالغرف والليالي والأسعار.
+
+> **ملاحظة إصدار 1.9.0:** تحديد منطقة التوصيل تلقائياً في إتمام الشراء من الموقع الحي أو المحفوظ على الخريطة مع تبسيط قسم التسليم وعرض ملخص المنطقة والخريطة المصغرة، وعرض جميع الأسعار بعملة العرض المختارة من الإعدادات (ريال يمني / سعودي / دولار) في كل التطبيق مع إظهار العملتين الأخريين كأسعار مساعدة.
 
 > **ملاحظة إصدار 1.8.0:** فصل إتمام الشراء بين «السوق العام» و«شيزن فود» مع احتساب توصيل شيزن فود تلقائياً وعنوان يدوي وخريطة تسليم.
 
@@ -82,6 +84,29 @@
 > **جديد 1.1.0:** قسم «شيزن فود» (للمدير العام `super_admin` فقط): بنرات طعام حتى 4 مع معاينة حية، المتاجر والمطاعم في 7 أقسام (إضافة/تعديل/حذف/استعادة الافتراضي)، الوجبات والمنتجات لكل متجر مع قوائم افتراضية جاهزة، وأسعار توصيل شيزن فود لمناطق عدن. إضافة إلى كل مزايا السواقين والمدن وتعييناتهم السابقة.
 
 > **إصلاح 1.0.2 (ويندوز):** إصلاح انهيار التطبيق عند حفظ أي تعديل (استبدال معاملات Firestore بـ WriteBatch)، وإصلاح إزالة تعيين السواق من المنطقة أو حذف السواق لتُحفظ بشكل نهائي (كتابة مستند `config/food_delivery` كاملاً بدون merge).
+
+---
+
+## 🗂️ تطبيق إدارة الحجوزات — CHIZEN Bookings 1.2.0
+
+### 📱 أندرويد (APK)
+
+| المعمارية | الملف | رابط التحميل المباشر |
+| --- | --- | --- |
+| arm64-v8a (الأحدث) | `CHIZEN-Bookings-1.2.0-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.2.0-bookings/CHIZEN-Bookings-1.2.0-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Bookings-1.2.0-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.2.0-bookings/CHIZEN-Bookings-1.2.0-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Bookings-1.2.0-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.2.0-bookings/CHIZEN-Bookings-1.2.0-x86_64.apk) |
+
+### 💻 ويندوز (Windows 10/11 — 64-bit)
+
+| النوع | الملف | رابط التحميل المباشر |
+| --- | --- | --- |
+| مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.2.0.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.2.0-bookings-windows/CHIZEN-Bookings-Setup-1.2.0.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-Bookings-Setup-1.2.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.2.0-bookings-windows/CHIZEN-Bookings-1.2.0-windows-portable.zip) |
+
+> **جديد 1.2.0:** التحكم الكامل بمحتوى السفر — بطاقات الخدمات (طيران / باصات / فنادق / حج وعمرة) بالمدن والأسعار ورفع الصور، مدن السفر لكل خدمة، إدارة بنرات السفر وبرامج الحج والعمرة، وعرض تفاصيل الحجوزات الجديدة (الفنادق والحج والعمرة) بشكل أوضح.
+
+> **ملاحظات:** يتصل التطبيق بمشروع Firebase `cheezan-app`؛ الدخول بحساب إداري بدور **مدير الحجوزات** (`bookings_mgr`) أو **المدير العام** (`super_admin`). إدارة الحجوزات: الطلبات الجديدة، عروض الأسعار، تأكيد سندات الدفع، إصدار التذاكر، إكمال/إلغاء/حذف الحجز، المحادثة مع العميل، والإشعارات.
 
 ---
 
