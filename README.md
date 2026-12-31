@@ -6,45 +6,45 @@
 
 ---
 
-## 🛍️ تطبيق العملاء — CHIZEN 1.11.4
+## 🛍️ تطبيق العملاء — CHIZEN 1.11.6
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-1.11.4-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.4/CHIZEN-1.11.4-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.4-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.4/CHIZEN-1.11.4-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.4-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.4/CHIZEN-1.11.4-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-1.11.6-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.6/CHIZEN-1.11.6-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.6-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.6/CHIZEN-1.11.6-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.6-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.6/CHIZEN-1.11.6-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Setup-1.11.4.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.4-windows/CHIZEN-Setup-1.11.4.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-1.11.4-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.4-windows/CHIZEN-1.11.4-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Setup-1.11.6.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.6-windows/CHIZEN-Setup-1.11.6.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-1.11.6-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.6-windows/CHIZEN-1.11.6-windows-portable.zip) |
 
-> **جديد 1.11.4:** تدفق حجز مبسّط جداً — **شريط حالة واحد** فقط (استلام الطلب → تأكيد وبانتظار الدفع → الدفع → التذكرة) بدون 7 مراحل. السعر النهائي يظهر للعميل مع تحديثات مستمرة من الإدارة.
+> **جديد 1.11.6:** تدفق حجز مبسّط جداً — **4 خطوات فقط** (استلام الطلب → تأكيد وبانتظار الدفع → الدفع → التذكرة) بدون أي أثر لمراحل الـ7. السعر النهائي يظهر للعميل مع تحديثات مستمرة من الإدارة.
 
 ---
 
-## 🗂️ تطبيق إدارة الحجوزات — CHIZEN Bookings 1.3.4
+## 🗂️ تطبيق إدارة الحجوزات — CHIZEN Bookings 1.3.5
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-Bookings-1.3.4-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.4-bookings/CHIZEN-Bookings-1.3.4-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Bookings-1.3.4-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.4-bookings/CHIZEN-Bookings-1.3.4-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Bookings-1.3.4-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.4-bookings/CHIZEN-Bookings-1.3.4-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-Bookings-1.3.5-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.5-bookings/CHIZEN-Bookings-1.3.5-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Bookings-1.3.5-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.5-bookings/CHIZEN-Bookings-1.3.5-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Bookings-1.3.5-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.5-bookings/CHIZEN-Bookings-1.3.5-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.3.4.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.4-bookings-windows/CHIZEN-Bookings-Setup-1.3.4.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-Bookings-1.3.4-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.4-bookings-windows/CHIZEN-Bookings-1.3.4-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.3.5.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.5-bookings-windows/CHIZEN-Bookings-Setup-1.3.5.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-Bookings-1.3.5-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.5-bookings-windows/CHIZEN-Bookings-1.3.5-windows-portable.zip) |
 
-> **جديد 1.3.4:** تبسيط مراحل الحجز إلى 4 خطوات عملية (استلام → تأكيد بانتظار الدفع → دفع/تذكرة → مكتمل) مع زر **تأكيد الحجز — بانتظار الدفع** وزر **تأكيد الدفع + إصدار التذكرة**. سعر نهائي مباشر (بدون تقريبي)، قائمة سواقين كاملة، رسوم توصيل تضاف للإجمالي، ومعرض صور للفنادق/الحج/العمرة.
+> **جديد 1.3.5:** تبسيط كامل إلى **4 خطوات فقط** (استلام → تأكيد بانتظار الدفع → إصدار التذكرة → مكتمل) بدون أي أثر لمراحل الـ7. زر **تأكيد الحجز — بانتظار الدفع** + زر **تأكيد الدفع + إصدار التذكرة**. سعر نهائي مباشر، قائمة سواقين، رسوم توصيل تضاف للإجمالي، ومعرض صور للفنادق/الحج/العمرة.
 
 > **ملاحظة:** الدخول بحساب Firebase `cheezan-app` بدور **مدير الحجوزات** (`bookings_mgr`) أو **المدير العام** (`super_admin`).
 
