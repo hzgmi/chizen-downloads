@@ -4,25 +4,24 @@
 
 روابط التحميل المباشرة لأحدث إصدارات تطبيق العملاء **CHIZEN** وتطبيق إدارة الحجوزات **CHIZEN Bookings** وتطبيق الإدارة **CHIZEN Admin** وتطبيق إدارة التوصيل **CHIZEN Food**.
 
----
-## 🛍️ تطبيق العملاء — CHIZEN 1.11.0
+---## 🛍️ تطبيق العملاء — CHIZEN 1.11.1
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-1.11.0-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.0/CHIZEN-1.11.0-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.0-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.0/CHIZEN-1.11.0-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.0-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.0/CHIZEN-1.11.0-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-1.11.1-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.1/CHIZEN-1.11.1-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.1-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.1/CHIZEN-1.11.1-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.1-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.1/CHIZEN-1.11.1-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Setup-1.11.0.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.0-windows/CHIZEN-Setup-1.11.0.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-1.11.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.0-windows/CHIZEN-1.11.0-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Setup-1.11.1.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.1-windows/CHIZEN-Setup-1.11.1.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-1.11.1-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.1-windows/CHIZEN-1.11.1-windows-portable.zip) |
 
-> **جديد 1.11.0:** خدمة التوصيل متاحة الآن لكل خدمات الحجز (طيران، باصات، حج وعمرة، فنادق) — عند اختيار العميل خدمة التوصيل يُعيَّن له سائق وتُضاف رسوم التوصيل إلى إجمالي سعر الحجز، مع عرض رسوم التوصيل وتفاصيل السائق (الاسم والهاتف والمركبة واللوحة) في تفاصيل الحجز وشاشة الطلبات.
+> **جديد 1.11.1:** تجربة سعر نهائي واضحة — العميل يرى **السعر النهائي فقط** (بدون سعر تقريبي) مع **تحديثات مستمرة** من الإدارة عند تغير التفاصيل/التوصيل. كما تتوفر خدمة التوصيل لكل خدمات الحجز (طيران، باصات، حج وعمرة، فنادق) مع إظهار رسوم التوصيل وبيانات السائق والمركبة واللوحة.
 
 ---
 
@@ -76,29 +75,26 @@
 
 > **إصلاح 1.0.2 (ويندوز):** إصلاح انهيار التطبيق عند حفظ أي تعديل (استبدال معاملات Firestore بـ WriteBatch)، وإصلاح إزالة تعيين السواق من المنطقة أو حذف السواق لتُحفظ بشكل نهائي (كتابة مستند `config/food_delivery` كاملاً بدون merge).
 
----
-## 🗂️ تطبيق إدارة الحجوزات — CHIZEN Bookings 1.3.0
+---## 🗂️ تطبيق إدارة الحجوزات — CHIZEN Bookings 1.3.1
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-Bookings-1.3.0-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.0-bookings/CHIZEN-Bookings-1.3.0-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Bookings-1.3.0-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.0-bookings/CHIZEN-Bookings-1.3.0-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Bookings-1.3.0-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.0-bookings/CHIZEN-Bookings-1.3.0-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-Bookings-1.3.1-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.1-bookings/CHIZEN-Bookings-1.3.1-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Bookings-1.3.1-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.1-bookings/CHIZEN-Bookings-1.3.1-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Bookings-1.3.1-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.1-bookings/CHIZEN-Bookings-1.3.1-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.3.0.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.0-bookings-windows/CHIZEN-Bookings-Setup-1.3.0.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-Bookings-1.3.0-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.0-bookings-windows/CHIZEN-Bookings-1.3.0-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.3.1.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.1-bookings-windows/CHIZEN-Bookings-Setup-1.3.1.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-Bookings-1.3.1-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.1-bookings-windows/CHIZEN-Bookings-1.3.1-windows-portable.zip) |
 
-> **جديد 1.3.0 (نظام إدارة حجوزات كامل):** تبويب **السواقين** لإدارة قائمة سواقين الحجوزات (إضافة / تعديل / إيقاف / تفعيل / حذف / بحث / استيراد مندوبي الحسابات) مع المركبة ورقم اللوحة والمنطقة ورسم التوصيل الافتراضي لكل سائق. تعيين السائق للحجز من تفاصيل الحجز يُضيف رسم توصيله تلقائياً إلى إجمالي سعر الحجز (ويمكن تعديل الرسوم يدوياً من بطاقة «خدمة التوصيل»). نموذج عرض السعر يعرض التفصيل: السعر الأساسي + التوصيل = الإجمالي. **معرض صور متعدد** (صور إضافية) للفنادق والبرامج والبطاقات والبنرات مع رفع الصور مباشرة من الجهاز وإظهارها في التطبيق.
+> **جديد 1.3.1:** تجربة **سعر نهائي** واضحة — السعر النهائي هو ما يراه العميل (بدون سعر تقريبي)، ويمكن للإدارة **تحديثه باستمرار** من التطبيق مع إشعار العميل. يشمل ذلك إضافة رسوم التوصيل إلى الإجمالي تلقائياً.
 
-> **إصلاح 1.2.2:** منع انهيار التطبيق على ويندوز عند تشغيله مع تطبيق العميل CHIZEN أو أي نسخة أخرى — عزل تخزين Firestore المحلي باسم تطبيق مستقل (`chizen-bookings`)، تعطيل التخزين المحلي (LevelDB) فعلياً على ويندوز، واستبدال بثّ `snapshots` باستقصاء دوري آمن.
-
-> **1.2.0:** التحكم الكامل بمحتوى السفر — بطاقات الخدمات (طيران / باصات / فنادق / حج وعمرة) بالمدن والأسعار ورفع الصور، مدن السفر لكل خدمة، إدارة بنرات السفر وبرامج الحج والعمرة.
+> **1.3.0 (نظام إدارة كامل):** تبويب **السواقين** (إضافة/تعديل/إيقاف/حذف/بحث/استيراد) مع المركبة واللوحة ورسم التوصيل الافتراضي، تعيين السائق للحجز، بطاقة «خدمة التوصيل» ورسومها، ومعرض صور متعدد للفنادق/برامج الحج والعمرة/البطاقات/البنرات (رفع مباشر من الجهاز).
 
 > **ملاحظة:** الدخول بحساب Firebase `cheezan-app` بدور **مدير الحجوزات** (`bookings_mgr`) أو **المدير العام** (`super_admin`).
 
