@@ -6,24 +6,24 @@
 
 ---
 
-## 🛍️ تطبيق العملاء — CHIZEN 1.11.11
+## 🛍️ تطبيق العملاء — CHIZEN 1.11.12
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-1.11.11-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.11/CHIZEN-1.11.11-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.11-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.11/CHIZEN-1.11.11-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.11-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.11/CHIZEN-1.11.11-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-1.11.12-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.12/CHIZEN-1.11.12-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.12-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.12/CHIZEN-1.11.12-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.12-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.12/CHIZEN-1.11.12-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Setup-1.11.11.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.11-windows/CHIZEN-Setup-1.11.11.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-1.11.11-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.11-windows/CHIZEN-1.11.11-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Setup-1.11.12.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.12-windows/CHIZEN-Setup-1.11.12.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-1.11.12-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.12-windows/CHIZEN-1.11.12-windows-portable.zip) |
 
-> **جديد 1.11.11:** اختيار وجهة التوصيل (المطار / موقف الباصات / الفندق) مع احتساب أجرة مختلفة لكل وجهة حسب المنطقة، وإرسال الوجهة وموقع العميل مع الحجز ليظهر للإدارة، وتوحيد مراحل متابعة الحجز إلى 4 مراحل واضحة.
+> **جديد 1.11.12:** اختيار وجهة التوصيل (المطار / موقف الباصات / الفندق) مع احتساب أجرة مختلفة لكل وجهة حسب المنطقة، وإرسال الوجهة وموقع العميل مع الحجز ليظهر للإدارة، وتوحيد مراحل متابعة الحجز إلى 4 مراحل واضحة.
 
 > **جديد 1.11.10:** عند اختيار «أحتاج توصيل» يظهر مربع خريطة لتحديد الموقع بدقة داخل عدن فقط، ويُحسب السعر النهائي بإضافة أجرة توصيل المنطقة المحددة تلقائياً.
 
