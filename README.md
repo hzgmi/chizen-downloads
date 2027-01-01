@@ -29,24 +29,24 @@
 
 ---
 
-## 🗂️ تطبيق إدارة الحجوزات — CHIZEN Bookings 1.3.9
+## 🗂️ تطبيق إدارة الحجوزات — CHIZEN Bookings 1.3.10
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-Bookings-1.3.9-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.9-bookings/CHIZEN-Bookings-1.3.9-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Bookings-1.3.9-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.9-bookings/CHIZEN-Bookings-1.3.9-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Bookings-1.3.9-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.9-bookings/CHIZEN-Bookings-1.3.9-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-Bookings-1.3.10-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings/CHIZEN-Bookings-1.3.10-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Bookings-1.3.10-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings/CHIZEN-Bookings-1.3.10-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Bookings-1.3.10-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings/CHIZEN-Bookings-1.3.10-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.3.9.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.9-bookings-windows/CHIZEN-Bookings-Setup-1.3.9.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-Bookings-1.3.9-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.9-bookings-windows/CHIZEN-Bookings-1.3.9-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.3.10.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings-windows/CHIZEN-Bookings-Setup-1.3.10.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-Bookings-1.3.10-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings-windows/CHIZEN-Bookings-1.3.10-windows-portable.zip) |
 
-> **جديد 1.3.9:** لوحة تفاصيل حجز مبسّطة — 4 مراحل فقط (استلام الطلب → تم التأكيد بانتظار الدفع → تم الدفع → تم إصدار التذكرة) بالضغط على المرحلة التالية، زر «اختيار سائق للمهمة»، زر «إرسال الموقع واتساب» يفتح واتساب برسالة جاهزة فيها موقع العميل ووجهته، وتحديد الوجهة (المطار / موقف الباصات / الفندق) مع أجرة مختلفة لكل وجهة حسب المنطقة.
+> **جديد 1.3.10:** لوحة تفاصيل حجز مبسّطة — 4 مراحل فقط (استلام الطلب → تم التأكيد بانتظار الدفع → تم الدفع → تم إصدار التذكرة) بالضغط على المرحلة التالية، زر «اختيار سائق للمهمة»، زر «إرسال الموقع واتساب» يفتح واتساب برسالة جاهزة فيها موقع العميل ووجهته، وتحديد الوجهة (المطار / موقف الباصات / الفندق) مع أجرة مختلفة لكل وجهة حسب المنطقة.
 
 > **جديد 1.3.8:** زر «تعديل السعر» خارجي فوق كل بطاقة/برنامج لتحديث السعر المعلن فقط، وزر «أسعار توصيل المناطق» في تبويب السواقين لتحديد أجرة التوصيل حسب منطقة العميل داخل عدن.
 
