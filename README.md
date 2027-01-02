@@ -60,6 +60,26 @@
 
 ---
 
+## 🛠️ تطبيق الإدارة العامة — CHIZEN Admin 1.6.4
+
+### 📱 أندرويد (APK)
+
+| النوع | الملف | التحميل |
+|---|---|---|
+| arm64-v8a (الأحدث) | `CHIZEN-Admin-1.6.4-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.6.4-admin/CHIZEN-Admin-1.6.4-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Admin-1.6.4-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.6.4-admin/CHIZEN-Admin-1.6.4-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Admin-1.6.4-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.6.4-admin/CHIZEN-Admin-1.6.4-x86_64.apk) |
+
+### 💻 ويندوز (Windows 10/11 — 64-bit)
+
+| النوع | الملف | التحميل |
+|---|---|---|
+| مثبّت (Setup) | `CHIZEN-Admin-Setup-1.6.4.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.6.4-admin-windows/CHIZEN-Admin-Setup-1.6.4.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-Admin-1.6.4-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.6.4-admin-windows/CHIZEN-Admin-1.6.4-windows-portable.zip) |
+
+> **جديد 1.6.4:** دور مستقل جديد «مدير شيزن فود (food_mgr)» في «الفريق والموظفون» — يُعيَّن من الإدارة العامة ويدخل تطبيق CHIZEN Food بنفس البريد وكلمة السر لإدارة محتوى شيزن فود والسواقين وأسعار التوصيل، دون دخول لوحة الإدارة العامة.
+---
+
 ## 🍔 تطبيق إدارة شيزن فود — CHIZEN Food 1.1.1
 
 ### 📱 أندرويد (APK)
