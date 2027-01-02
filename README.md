@@ -58,4 +58,23 @@
 
 ---
 
+---
 
+## 🍔 تطبيق إدارة شيزن فود — CHIZEN Food 1.1.1
+
+### 📱 أندرويد (APK)
+
+| النوع | الملف | التحميل |
+|---|---|---|
+| arm64-v8a (الأحدث) | `CHIZEN-Food-1.1.1-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-food-flutter/releases/download/v1.1.1-food/CHIZEN-Food-1.1.1-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Food-1.1.1-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-food-flutter/releases/download/v1.1.1-food/CHIZEN-Food-1.1.1-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Food-1.1.1-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-food-flutter/releases/download/v1.1.1-food/CHIZEN-Food-1.1.1-x86_64.apk) |
+
+### 💻 ويندوز (Windows 10/11 — 64-bit)
+
+| النوع | الملف | التحميل |
+|---|---|---|
+| مثبّت (Setup) | `CHIZEN-Food-Setup-1.1.1.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-food-flutter/releases/download/v1.1.1-food-windows/CHIZEN-Food-Setup-1.1.1.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-Food-1.1.1-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-food-flutter/releases/download/v1.1.1-food-windows/CHIZEN-Food-1.1.1-windows-portable.zip) |
+
+> **جديد 1.1.1:** دعم دور «مدير شيزن فود (food_mgr)» المستقل الذي يُعيَّن من الإدارة العامة — يدخل بهذا التطبيق ويدير قسم «شيزن فود» كاملاً (البنرات والمتاجر والوجبات وأسعار توصيل عدن) والسواقين والمدن، دون الحاجة لصلاحية المدير العام.
