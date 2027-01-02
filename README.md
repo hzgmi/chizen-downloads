@@ -6,22 +6,24 @@
 
 ---
 
-## 🛍️ تطبيق العملاء — CHIZEN 1.11.13
+## 🛍️ تطبيق العملاء — CHIZEN 1.11.14
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-1.11.13-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.13/CHIZEN-1.11.13-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.13-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.13/CHIZEN-1.11.13-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.13-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.13/CHIZEN-1.11.13-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-1.11.14-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14/CHIZEN-1.11.14-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.14-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14/CHIZEN-1.11.14-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.14-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14/CHIZEN-1.11.14-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Setup-1.11.13.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.13-windows/CHIZEN-Setup-1.11.13.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-1.11.13-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.13-windows/CHIZEN-1.11.13-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Setup-1.11.14.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14-windows/CHIZEN-Setup-1.11.14.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-1.11.14-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14-windows/CHIZEN-1.11.14-windows-portable.zip) |
+
+> **جديد 1.11.14:** إمكانية كتابة أسماء دول الترانزيت عند إضافة وجهة فيها ترانزيت (من تطبيق إدارة الحجوزات) وظهورها للعميل عند اختيار الوجهة، وإكمال الثيم الداكن لشاشة إتمام الشراء والسلة وتفاصيل الطلب والمنتج وتسجيل الدخول وبقية شاشات التطبيق.
 
 > **جديد 1.11.13:** اختيار وجهة التوصيل (المطار / موقف الباصات / الفندق) مع احتساب أجرة مختلفة لكل وجهة حسب المنطقة، وإرسال الوجهة وموقع العميل مع الحجز ليظهر للإدارة، وتوحيد مراحل متابعة الحجز إلى 4 مراحل واضحة.
 
@@ -29,22 +31,24 @@
 
 ---
 
-## 🗂️ تطبيق إدارة الحجوزات — CHIZEN Bookings 1.3.10
+## 🗂️ تطبيق إدارة الحجوزات — CHIZEN Bookings 1.3.11
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-Bookings-1.3.10-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings/CHIZEN-Bookings-1.3.10-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Bookings-1.3.10-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings/CHIZEN-Bookings-1.3.10-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Bookings-1.3.10-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings/CHIZEN-Bookings-1.3.10-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-Bookings-1.3.11-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.11-bookings/CHIZEN-Bookings-1.3.11-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-Bookings-1.3.11-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.11-bookings/CHIZEN-Bookings-1.3.11-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-Bookings-1.3.11-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.11-bookings/CHIZEN-Bookings-1.3.11-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.3.10.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings-windows/CHIZEN-Bookings-Setup-1.3.10.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-Bookings-1.3.10-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.10-bookings-windows/CHIZEN-Bookings-1.3.10-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Bookings-Setup-1.3.11.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.11-bookings-windows/CHIZEN-Bookings-Setup-1.3.11.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-Bookings-1.3.11-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.3.11-bookings-windows/CHIZEN-Bookings-1.3.11-windows-portable.zip) |
+
+> **جديد 1.3.11:** في «محتوى الحجوزات ← مدن السفر» يمكن تحديد «هذه الوجهة فيها ترانزيت» وكتابة أسماء الدول التي سيتوقف عندها الترانزيت لتظهر للعميل مع الوجهة.
 
 > **جديد 1.3.10:** لوحة تفاصيل حجز مبسّطة — 4 مراحل فقط (استلام الطلب → تم التأكيد بانتظار الدفع → تم الدفع → تم إصدار التذكرة) بالضغط على المرحلة التالية، زر «اختيار سائق للمهمة»، زر «إرسال الموقع واتساب» يفتح واتساب برسالة جاهزة فيها موقع العميل ووجهته، وتحديد الوجهة (المطار / موقف الباصات / الفندق) مع أجرة مختلفة لكل وجهة حسب المنطقة.
 
