@@ -6,22 +6,24 @@
 
 ---
 
-## 🛍️ تطبيق العملاء — CHIZEN 1.11.14
+## 🛍️ تطبيق العملاء — CHIZEN 1.11.15
 
 ### 📱 أندرويد (APK)
 
 | المعمارية | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| arm64-v8a (الأحدث) | `CHIZEN-1.11.14-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14/CHIZEN-1.11.14-arm64-v8a.apk) |
-| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.14-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14/CHIZEN-1.11.14-armeabi-v7a.apk) |
-| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.14-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14/CHIZEN-1.11.14-x86_64.apk) |
+| arm64-v8a (الأحدث) | `CHIZEN-1.11.15-arm64-v8a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.15/CHIZEN-1.11.15-arm64-v8a.apk) |
+| armeabi-v7a (أجهزة 32-bit) | `CHIZEN-1.11.15-armeabi-v7a.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.15/CHIZEN-1.11.15-armeabi-v7a.apk) |
+| x86_64 (محاكيات / أجهزة Intel) | `CHIZEN-1.11.15-x86_64.apk` | [تحميل APK](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.15/CHIZEN-1.11.15-x86_64.apk) |
 
 ### 💻 ويندوز (Windows 10/11 — 64-bit)
 
 | النوع | الملف | رابط التحميل المباشر |
 | --- | --- | --- |
-| مثبّت (Setup) | `CHIZEN-Setup-1.11.14.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14-windows/CHIZEN-Setup-1.11.14.exe) |
-| نسخة محمولة (Portable) | `CHIZEN-1.11.14-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.14-windows/CHIZEN-1.11.14-windows-portable.zip) |
+| مثبّت (Setup) | `CHIZEN-Setup-1.11.15.exe` | [تحميل المثبّت](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.15-windows/CHIZEN-Setup-1.11.15.exe) |
+| نسخة محمولة (Portable) | `CHIZEN-1.11.15-windows-portable.zip` | [تحميل ZIP](https://github.com/hzgmi/chizen-downloads/releases/download/v1.11.15-windows/CHIZEN-1.11.15-windows-portable.zip) |
+
+> **جديد 1.11.15:** توحيد «السعر المعلن» في بطاقات عروض الحجز مع السعر داخل نموذج الحجز قبل أجرة التوصيل، وإصلاح تحويل العملة عند اختيار الريال السعودي أو الدولار (كان يظهر 1.34 بدل 555.00)، وتوضيح «السعر عند الطلب» للعروض بلا سعر معلن.
 
 > **جديد 1.11.14:** إمكانية كتابة أسماء دول الترانزيت عند إضافة وجهة فيها ترانزيت (من تطبيق إدارة الحجوزات) وظهورها للعميل عند اختيار الوجهة، وإكمال الثيم الداكن لشاشة إتمام الشراء والسلة وتفاصيل الطلب والمنتج وتسجيل الدخول وبقية شاشات التطبيق.
 
